@@ -13,7 +13,7 @@ export const menuItems = [
       name: "Potato Bites",
       price: 150,
       image:
-      "https://in.images.search.yahoo.com/images/view;_ylt=Awr1QjOaDRBqi_YOO2m9HAx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkAzk0MzIwOGMxYjVjMzhjMTJkMGE3MWVlMTY1ZmJkOTAyBGdwb3MDMwRpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dpotato%2Bwedges%26type%3DE210IN826G0%26fr%3Dmcafee%26fr2%3Dpiv-web%26tab%3Dorganic%26ri%3D3&w=800&h=1200&imgurl=www.texanerin.com%2Fcontent%2Fuploads%2F2011%2F10%2Fpotato-wedges-6.jpg&rurl=https%3A%2F%2Fstorage.googleapis.com%2Fdpcrfhwlblooie%2Fpotato-wedges-la-gi.html&size=798KB&p=potato+wedges&oid=943208c1b5c38c12d0a71ee165fbd902&fr2=piv-web&fr=mcafee&tt=Potato+Wedges+La+Gi+at+Mark+Cortese+blog&b=0&ni=21&no=3&ts=&tab=organic&sigr=fN_NreUe19Aw&sigb=K_2H0.9yhz6U&sigi=Bur2wm5PEG9L&sigt=42X7K.hK_y.v&.crumb=080mFpVnfrl&fr=mcafee&fr2=piv-web&type=E210IN826G0",
+      "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?q=80&w=1200&auto=format&fit=crop",
       category: "Snacks",
     },
   
@@ -22,7 +22,7 @@ export const menuItems = [
       name: "Chips",
       price: 80,
       image:
-        "https://images.unsplash.com/photo-1585238342024-78d387f4a707?q=80&w=1200&auto=format&fit=crop",
+       "https://images.unsplash.com/photo-1566478989037-eec170784d0b?q=80&w=1200&auto=format&fit=crop",
       category: "Snacks",
     },
   
