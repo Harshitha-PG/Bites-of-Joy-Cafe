@@ -13,7 +13,7 @@ export const menuItems = [
       name: "Potato Bites",
       price: 150,
       image:
-      "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1639024471283-03518883512d?q=80&w=1200&auto=format&fit=crop",
       category: "Snacks",
     },
   
